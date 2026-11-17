@@ -1,0 +1,14 @@
+# Paste the full Cookie header of a logged-in Douyin web session here (must contain sessionid).
+# Get it from browser F12 > Network > any douyin.com request > Request Headers > cookie.
+# Real cookie files (cookie.txt) are git-ignored; this file is only a format example.
+
+# This tutorial only demonstrates some of the methods for obtaining the required Cookie; other methods may also be used. The browser used in this tutorial is Chrome.
+# 1. Open the browser (incognito mode is optional) and go to https://www.douyin.com/.
+# 2. Log in to your Douyin account (this step may be skipped).
+# 3. Press F12 to open the Developer Tools.
+# 4. Select the Network tab.
+# 5. Tick Preserve log.
+# 6. Enter "enter_pc_once" in the Filter box.
+# 7. Click to load the comment section of any post.
+# 8. In the Developer Tools window, select the request related to "self/?device_platform=webapp" (if no such request appears, repeat Step 7).
+# 9. Select all and copy the Cookie value, create a cookie.txt file, and paste the value into that file.
